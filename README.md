@@ -52,6 +52,7 @@
 
 ### Frontend & UI
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=white)
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -81,6 +82,7 @@
 ### Databases & Formats
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![IndexedDB](https://img.shields.io/badge/IndexedDB-4A4A4A?style=flat)
 ![HDF5](https://img.shields.io/badge/HDF5-1067A1?style=flat&logo=HDF5&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-6E9EFF?style=flat&logo=json&logoColor=white)
 
